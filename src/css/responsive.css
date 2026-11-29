@@ -1,0 +1,125 @@
+/* =============================================
+   KULDEEP PORTFOLIO — RESPONSIVE STYLES
+   ============================================= */
+
+/* ---- Tablet (≤ 1024px) ---- */
+@media (max-width: 1024px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 3rem;
+  }
+
+  .hero-desc { max-width: 100%; }
+  .hero-actions { justify-content: center; }
+  .hero-stats  { justify-content: center; }
+
+  .hero-visual {
+    order: -1;
+  }
+
+  .hero-avatar-wrap {
+    width: 260px; height: 260px;
+  }
+
+  .skill-badge.b1 { left: -10px; }
+  .skill-badge.b2 { right: -10px; }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .contact-wrap {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}
+
+/* ---- Mobile (≤ 768px) ---- */
+@media (max-width: 768px) {
+  :root { font-size: 15px; }
+
+  section { padding: 5rem 0; }
+
+  nav {
+    padding: 1rem 1.25rem;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0; right: -100%;
+    width: 70%;
+    height: 100vh;
+    background: rgba(10,10,15,.97);
+    backdrop-filter: blur(20px);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+    transition: right .4s cubic-bezier(.4,0,.2,1);
+    border-left: 1px solid var(--border);
+    z-index: 999;
+  }
+
+  .nav-links.open { right: 0; }
+
+  .nav-links a { font-size: 1.1rem; }
+
+  .nav-hamburger { display: flex; }
+
+  .hero-avatar-wrap { width: 220px; height: 220px; }
+
+  .hero-avatar-ring  { inset: -12px; }
+  .hero-avatar-ring-2{ inset: -24px; }
+
+  .hero-stats { gap: 1.5rem; flex-wrap: wrap; justify-content: center; }
+
+  .skill-badge.b1,
+  .skill-badge.b3 { left: -50px; }
+  .skill-badge.b2,
+  .skill-badge.b4 { right: -50px; }
+
+  .about-visual { grid-template-columns: 1fr; }
+  .about-card.span2 { grid-column: span 1; }
+
+  .projects-grid { grid-template-columns: 1fr; }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .timeline { padding-left: 1.25rem; }
+  .timeline-item { padding: 0 0 2.5rem 2rem; }
+
+  .contact-form { padding: 1.5rem; }
+
+  .btn { padding: .75rem 1.5rem; font-size: .9rem; }
+}
+
+/* ---- Small Mobile (≤ 480px) ---- */
+@media (max-width: 480px) {
+  .container { padding: 0 1.25rem; }
+
+  .hero-name { font-size: 2.8rem; }
+
+  .hero-actions { flex-direction: column; align-items: center; }
+  .hero-actions .btn { width: 100%; justify-content: center; }
+
+  .skill-badge { display: none; }
+
+  .projects-filter { gap: .5rem; }
+  .filter-btn { font-size: .78rem; padding: .4rem .9rem; }
+
+  .contact-channel { flex-wrap: wrap; }
+}
+
+/* ---- Dark mode preference (always dark) already set via CSS vars ---- */
+
+/* ---- Print ---- */
+@media print {
+  .cursor, .cursor-follower, #bg-canvas, .loader, #scroll-progress { display: none !important; }
+  body { background: white; color: black; }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kuldeep — The Web Developer</title>
+    <meta name="description" content="Kuldeep – The Web Developer. Building beautiful, fast, and functional web experiences." />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="src/css/style.css" />
+    <link rel="stylesheet" href="src/css/animations.css" />
+    <link rel="stylesheet" href="src/css/responsive.css" />
+</head>
+
+<body>
+
+    <!-- ========== CANVAS BACKGROUND ========== -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- ========== CURSOR ========== -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- ========== LOADER ========== -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <span class="loader-text">Captain K</span>
+            <div class="loader-bar">
+                <div class="loader-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== NAVBAR ========== -->
+    <div id="navbar-root"></div>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main>
+        <div id="hero-root"></div>
+        <div id="about-root"></div>
+        <div id="experience-root"></div>
+        <div id="projects-root"></div>
+        <div id="contact-root"></div>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <div id="footer-root"></div>
+
+    <!-- Scripts -->
+    <script src="src/js/data.js"></script>
+    <script src="src/js/navbar.js"></script>
+    <script src="src/js/hero.js"></script>
+    <script src="src/js/about.js"></script>
+    <script src="src/js/experience.js"></script>
+    <script src="src/js/projects.js"></script>
+    <script src="src/js/contact.js"></script>
+    <script src="src/js/footer.js"></script>
+    <script src="src/js/animations.js"></script>
+    <script src="src/js/main.js"></script>
+</body>
+
+</html>
