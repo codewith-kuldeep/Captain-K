@@ -2,7 +2,7 @@
    navbar.js — Navigation Component
    ============================================= */
 
-function renderNavbar() {
+export function renderNavbar() {
     const root = document.getElementById('navbar-root');
     root.innerHTML = `
     <div id="scroll-progress"></div>
