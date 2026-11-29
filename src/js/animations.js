@@ -6,7 +6,7 @@
 
 
 /* ---- Particle Canvas ---- */
-function initCanvas() {
+export function initCanvas() {
     const canvas = document.getElementById('bg-canvas');
     const ctx = canvas.getContext('2d');
     let W, H, particles = [],
@@ -105,7 +105,7 @@ function initCanvas() {
 }
 
 /* ---- Scroll Reveal ---- */
-function initScrollReveal() {
+export function initScrollReveal() {
     const reveals = document.querySelectorAll('.reveal');
     const obs = new IntersectionObserver(entries => {
         entries.forEach(e => {
@@ -119,7 +119,7 @@ function initScrollReveal() {
 }
 
 /* ---- Custom Cursor ---- */
-function initCursor() {
+export function initCursor() {
     const cursor = document.getElementById('cursor');
     const follower = document.getElementById('cursor-follower');
     if (!cursor || !follower) return;
@@ -152,7 +152,7 @@ function initCursor() {
 }
 
 /* ---- Smooth scroll for anchor links ---- */
-function initSmoothScroll() {
+export function initSmoothScroll() {
     document.querySelectorAll('a[href^="#"]').forEach(a => {
         a.addEventListener('click', e => {
             const id = a.getAttribute('href').slice(1);

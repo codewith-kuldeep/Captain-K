@@ -2,6 +2,11 @@
    main.js — Bootstrap / App Entry Point
    ============================================= */
 
+import { initCanvas } from './animations.js';
+import { initScrollReveal } from './animations.js';
+import { initCursor } from './animations.js';
+import { initSmoothScroll } from './animations.js';
+
 import { renderNavbar } from './navbar.js';
 import { renderHero } from './hero.js';
 import { renderAbout } from './about.js';
