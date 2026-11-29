@@ -2,39 +2,53 @@
    main.js — Bootstrap / App Entry Point
    ============================================= */
 
+import './about.js';
+import './animations.js'
+import './contact.js';
+import './data.js'
+import './experience.js';
+import './footer.js';
+import './hero.js';
+import './navbar.js';
+import './projects.js';
+
+
+
+
+
 document.addEventListener('DOMContentLoaded', () => {
 
-  /* 1. Render all sections */
-  renderNavbar();
-  renderHero();
-  renderAbout();
-  renderExperience();
-  renderProjects();
-  renderContact();
-  renderFooter();
+    /* 1. Render all sections */
+    renderNavbar();
+    renderHero();
+    renderAbout();
+    renderExperience();
+    renderProjects();
+    renderContact();
+    renderFooter();
 
-  /* 2. Init canvas particles */
-  initCanvas();
+    /* 2. Init canvas particles */
+    initCanvas();
 
-  /* 3. Init scroll reveal */
-  initScrollReveal();
+    /* 3. Init scroll reveal */
+    initScrollReveal();
 
-  /* 4. Init custom cursor */
-  initCursor();
+    /* 4. Init custom cursor */
+    initCursor();
 
-  /* 5. Smooth scroll */
-  initSmoothScroll();
+    /* 5. Smooth scroll */
+    initSmoothScroll();
 
-  /* 6. Hide loader after short delay */
-  const loader = document.getElementById('loader');
-  window.addEventListener('load', () => {
-    setTimeout(() => {
-      loader.classList.add('hidden');
-    }, 1500);
-  });
-  /* Fallback if load event already fired */
-  setTimeout(() => loader.classList.add('hidden'), 2500);
+    /* 6. Hide loader after short delay */
+    const loader = document.getElementById('loader');
+    window.addEventListener('load', () => {
+        setTimeout(() => {
+            loader.classList.add('hidden');
+        }, 1500);
+    });
+    /* Fallback if load event already fired */
+    setTimeout(() => loader.classList.add('hidden'), 2500);
 
-  /* 7. Re-run scroll reveal after all render */
-  setTimeout(initScrollReveal, 300);
+    /* 7. Re-run scroll reveal after all render */
+    setTimeout(initScrollReveal, 300);
 });
