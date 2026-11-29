@@ -2,6 +2,8 @@
    experience.js — Experience / Timeline Component
    ============================================= */
 
+import { KD } from './data.js';
+
 export function renderExperience() {
     const root = document.getElementById('experience-root');
 

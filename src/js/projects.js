@@ -2,7 +2,11 @@
    projects.js — Projects Showcase Component
    ============================================= */
 
+
+import { KD } from './data.js';
+
 let activeFilter = 'all';
+
 
 export function renderProjects() {
     const root = document.getElementById('projects-root');

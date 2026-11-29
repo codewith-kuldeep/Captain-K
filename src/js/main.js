@@ -1,6 +1,7 @@
 /* =============================================
    main.js — Bootstrap / App Entry Point
    ============================================= */
+
 import { renderNavbar } from './navbar.js';
 import { renderHero } from './hero.js';
 import { renderAbout } from './about.js';

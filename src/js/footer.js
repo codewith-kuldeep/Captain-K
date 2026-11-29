@@ -2,6 +2,8 @@
    footer.js — Footer Component
    ============================================= */
 
+import { KD } from './data.js';
+
 export function renderFooter() {
     const root = document.getElementById('footer-root');
     const year = new Date().getFullYear();

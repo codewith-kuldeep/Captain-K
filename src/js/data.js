@@ -3,7 +3,7 @@
    Edit THIS file to customise your portfolio!
    ============================================= */
 
-const KD = {
+export const KD = {
 
     /* ---- Personal Info ---- */
     name: "Kuldeep",

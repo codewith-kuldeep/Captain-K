@@ -3,6 +3,8 @@
    ✅ Form sends all details directly to WhatsApp
    ============================================= */
 
+import { KD } from './data.js';
+
 export function renderContact() {
     const root = document.getElementById('contact-root');
     const wa = `https://wa.me/${KD.whatsapp}?text=Hi%20Kuldeep!%20I%20saw%20your%20portfolio%20and%20would%20love%20to%20connect.`;

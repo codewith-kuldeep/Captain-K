@@ -2,6 +2,8 @@
    hero.js — Hero Section Component
    ============================================= */
 
+import { KD } from './data.js';
+
 export function renderHero() {
     const root = document.getElementById('hero-root');
     root.innerHTML = `

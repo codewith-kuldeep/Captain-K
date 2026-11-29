@@ -2,6 +2,8 @@
    about.js — About Section Component
    ============================================= */
 
+import { KD } from './data.js';
+
 export function renderAbout() {
     const root = document.getElementById('about-root');
 
