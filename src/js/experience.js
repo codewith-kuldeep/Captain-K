@@ -2,10 +2,10 @@
    experience.js — Experience / Timeline Component
    ============================================= */
 
-function renderExperience() {
-  const root = document.getElementById('experience-root');
+export function renderExperience() {
+    const root = document.getElementById('experience-root');
 
-  const itemsHTML = KD.experience.map(e => `
+    const itemsHTML = KD.experience.map(e => `
     <div class="timeline-item">
       <div class="timeline-dot"></div>
       <div class="timeline-period">${e.period}</div>

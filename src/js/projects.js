@@ -4,7 +4,7 @@
 
 let activeFilter = 'all';
 
-function renderProjects() {
+export function renderProjects() {
     const root = document.getElementById('projects-root');
 
     const categories = ['all', ...new Set(KD.projects.map(p => p.category))];

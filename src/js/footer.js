@@ -2,7 +2,7 @@
    footer.js — Footer Component
    ============================================= */
 
-function renderFooter() {
+export function renderFooter() {
     const root = document.getElementById('footer-root');
     const year = new Date().getFullYear();
 

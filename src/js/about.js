@@ -2,14 +2,14 @@
    about.js — About Section Component
    ============================================= */
 
-function renderAbout() {
-  const root = document.getElementById('about-root');
+export function renderAbout() {
+    const root = document.getElementById('about-root');
 
-  const skillsHTML = KD.skills
-    .map((s, i) => `<span class="skill-pill reveal" style="transition-delay:${i * 40}ms">${s}</span>`)
-    .join('');
+    const skillsHTML = KD.skills
+        .map((s, i) => `<span class="skill-pill reveal" style="transition-delay:${i * 40}ms">${s}</span>`)
+        .join('');
 
-  const cardsHTML = KD.aboutCards.map(c => `
+    const cardsHTML = KD.aboutCards.map(c => `
     <div class="about-card${c.span2 ? ' span2' : ''} reveal">
       <div class="about-card-icon">${c.icon}</div>
       <div class="about-card-title">${c.title}</div>
@@ -17,7 +17,7 @@ function renderAbout() {
     </div>
   `).join('');
 
-  root.innerHTML = `
+    root.innerHTML = `
     <section id="about">
       <div class="container">
         <div class="about-grid">

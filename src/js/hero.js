@@ -2,7 +2,7 @@
    hero.js — Hero Section Component
    ============================================= */
 
-function renderHero() {
+export function renderHero() {
     const root = document.getElementById('hero-root');
     root.innerHTML = `
     <section id="hero">

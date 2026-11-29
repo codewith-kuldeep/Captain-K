@@ -2,6 +2,12 @@
    main.js — Bootstrap / App Entry Point
    ============================================= */
 import { renderNavbar } from './navbar.js';
+import { renderHero } from './hero.js';
+import { renderAbout } from './about.js';
+import { renderExperience } from './experience.js';
+import { renderProjects } from './projects.js';
+import { renderContact } from './contact.js';
+import { renderFooter } from './footer.js';
 
 
 import './about.js';
