@@ -13,7 +13,7 @@ export const KD = {
     bio: `I craft pixel-perfect, performance-first web experiences that solve real problems. From sleek landing pages to full-stack applications, I bring ideas to life with clean code and creative design.`,
     location: "India 🇮🇳",
     available: true,
-    avatar: "/ME.jpeg",
+    avatar: "assets/images/ME.jpeg",
 
     /* ---- Contact ---- */
     whatsapp: "9368869685",
