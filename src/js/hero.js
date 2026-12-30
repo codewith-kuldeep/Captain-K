@@ -65,7 +65,9 @@ export function renderHero() {
               <div class="hero-avatar-ring-2"></div>
               <div class="hero-avatar-ring"></div>
               <div class="hero-avatar">
-                <div class="hero-avatar-placeholder">K</div>
+                <div class="hero-avatar-placeholder">
+                  <img src="${KD.avatar}" alt="${KD.name}" />
+                </div>
               </div>
               <div class="hero-skill-badges">
                 <div class="skill-badge b1">⚡ React.js</div>
